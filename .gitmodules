@@ -2,6 +2,10 @@
 	path = .registry
 	url = https://github.com/aleks-wehi/aleks-wehi.r-universe.dev
 	branch = HEAD
+[submodule "BiocParallel"]
+	path = BiocParallel
+	url = https://github.com/bioc/BiocParallel
+	branch = RELEASE_3_24
 [submodule "PlotTrellis"]
 	path = PlotTrellis
 	url = https://github.com/aleks-wehi/PlotTrellis
